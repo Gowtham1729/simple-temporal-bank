@@ -2,6 +2,8 @@
 
 This project demonstrates a reliable money transfer workflow implemented in Go using the **Temporal Saga Pattern**. It simulates transferring money from one account to another, ensuring eventual consistency in the event of step failures.
 
+<img width="1710" height="949" alt="image" src="https://github.com/user-attachments/assets/9e74c51f-79af-42ea-ba9d-eb895b65deea" />
+
 ## Features
 
 - **Saga Pattern**: If the debit activity succeeds but the credit activity fails, a compensation action (`RefundDebitActivity`) is executed to refund the sender.
